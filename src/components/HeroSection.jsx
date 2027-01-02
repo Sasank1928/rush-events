@@ -108,14 +108,7 @@ export default function HeroSection() {
               &ldquo;Your One-Stop Destination for Unforgettable Celebrations!&rdquo;
             </motion.p>
 
-            <motion.p
-              initial={{ opacity: 0, y: 18 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.65, delay: 0.32 }}
-              className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-ivory/88 sm:text-base lg:mx-0"
-            >
-              
-            </motion.p>
+            
 
             {/* Primary Actions */}
             <motion.div
