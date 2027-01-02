@@ -114,8 +114,7 @@ export default function HeroSection() {
               transition={{ duration: 0.65, delay: 0.32 }}
               className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-ivory/88 sm:text-base lg:mx-0"
             >
-              From birthdays and weddings to private parties and college celebrations, we transform
-              your special moments into extraordinary experiences.
+              
             </motion.p>
 
             {/* Primary Actions */}
