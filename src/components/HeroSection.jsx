@@ -108,7 +108,7 @@ export default function HeroSection() {
               &ldquo;Your One-Stop Destination for Unforgettable Celebrations!&rdquo;
             </motion.p>
 
-            
+           
 
             {/* Primary Actions */}
             <motion.div
